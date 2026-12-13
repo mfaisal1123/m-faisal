@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mfaisal1123.github.io/m-faisal/sitemap.xml
